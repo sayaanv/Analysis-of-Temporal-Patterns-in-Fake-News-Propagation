@@ -1,0 +1,18 @@
+Project Title: Analysis of Temporal Patterns in Fake News Propagation
+Duration: Completed May 2025
+Institution: SRM Institute of Science and Technology
+
+Description:
+Developed a deep learning-based framework for early detection of fake news on social media, leveraging temporal user engagement patterns and propagation-based modeling. Utilized hybrid architectures combining CNN, LSTM, Bi-LSTM, and Graph Convolutional Networks (GCN) to analyze user interaction time series and news dissemination graphs. Implemented real-time data ingestion and processing pipelines using Twitter API, Apache Kafka, and AWS cloud services. Achieved 93% accuracy and 0.96 AUC-ROC in detecting misinformation, surpassing traditional content-based methods.
+
+Key Technologies: Python, TensorFlow, PyTorch, NetworkX, Tweepy, AWS (EC2, S3, Lambda), Apache Kafka, Redis, Power BI, Grafana
+
+Achievements:
+
+Designed and deployed hybrid Bi-LSTM + GCN models for structural and temporal analysis of fake news propagation
+
+Conducted simulation-based testing to model user engagement and platform interventions
+
+Developed real-time alerting and visualization dashboards for monitoring misinformation spread
+
+Demonstrated improved detection speed and robustness leveraging behavioral and network dynamics
