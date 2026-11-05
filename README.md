@@ -1,38 +1,14 @@
-# Analysis of Temporal Patterns in Fake News Propagation
+## Reported Model Results
 
-A deep learning project focused on early fake news detection using temporal user engagement patterns and propagation structure.
+The project report compares two approaches:
 
-**Completed:** May 2025  
-**Institution:** SRM Institute of Science and Technology
+| Model | Accuracy | Precision | Recall | F1-score | AUC-ROC |
+|---|---:|---:|---:|---:|---:|
+| CNN + LSTM | 87.4% | 85.2% | 83.6% | 84.4% | 0.89 |
+| Bi-LSTM + GCN | 93.1% | 91.6% | 92.8% | 92.2% | 0.96 |
 
-## Overview
+These figures are reported in the project report. The source code and experiment scripts are not currently included in this repository.
 
-This project developed a framework for analyzing how fake news spreads on social media. It combines temporal and network-based analysis to study propagation patterns and support early detection.
+## Repository Contents
 
-## Model Approach
-
-The project used a hybrid **Bi-LSTM and GCN** approach:
-
-- Bi-LSTM for temporal patterns
-- GCN for propagation structure and network relationships
-
-Simulation-based testing modeled user engagement and platform interventions.
-
-## Work Completed
-
-- Designed and deployed hybrid Bi-LSTM and GCN models for structural and temporal analysis.
-- Conducted simulation-based testing of user engagement and platform interventions.
-- Developed real-time alerting and visualization dashboards to monitor misinformation spread.
-- Evaluated detection speed and robustness using behavioral and network dynamics.
-
-## Technologies
-
-- **Machine learning:** Python, TensorFlow, PyTorch
-- **Graph and social data:** NetworkX, Tweepy
-- **Streaming and data services:** Apache Kafka, Redis
-- **Cloud:** AWS EC2, S3, Lambda
-- **Dashboards and monitoring:** Power BI, Grafana
-
-## Project Information
-
-This project was completed in May 2025 at SRM Institute of Science and Technology.
+This repository contains project documentation. It does not currently include the implementation source code or instructions to reproduce the experiments.
